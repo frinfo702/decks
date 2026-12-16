@@ -1,0 +1,19 @@
+{
+  "skills": {
+    "figures": {
+      "commit": "d76d0be81baf16a665524244d019883ce5861313",
+      "computedHash": "9066f7fcf94f70ef39cbfa2f2ec3a6e38dda6100b0baccfdd18f180d3bb6bb04",
+      "skillPath": "skills/figures/SKILL.md",
+      "source": "frinfo702/skills",
+      "sourceType": "github"
+    },
+    "slides": {
+      "commit": "d76d0be81baf16a665524244d019883ce5861313",
+      "computedHash": "f02eadc9825610c67705cf2490e9e9b20d32bcb579d70f658d770ff307e51f03",
+      "skillPath": "skills/slides/SKILL.md",
+      "source": "frinfo702/skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

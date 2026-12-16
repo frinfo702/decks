@@ -1,0 +1,26 @@
+// Before submit, please check these checklist for higher evaluation
+
+Title
+- Is the title clear?
+- Is it an interesting title?
+- Does the title page include name, affiliation, date, title, picture?
+
+Background
+- Is the broader context mentioned and briefly explained?
+- What does the application do?
+
+Explanation of the system
+- Is the system explained with an understandable diagram?
+
+Technology and Methods
+- Is one or several of the technologies or methods explained?
+- Are there gaps?
+
+User experience, evaluation
+- Were user studies or evaluation studies for this app mentioned?
+
+Discussion
+- Were pros and cons discussed? Personal opinion given?
+
+Presentation
+From a graphical design perspective, was the presentation appealing?
